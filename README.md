@@ -51,3 +51,6 @@ Completed – Initial Portfolio Version.
 Author
 
 Developed as a Computer Science student portfolio project.
+## Dashboard Preview
+
+![StudentHub Dashboard](./dashboard-overview.png)
