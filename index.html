@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purple Luxury | Student Management</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">S</div>
+                <div>
+                    <h3>StudentHub</h3>
+                    <span>Management System</span>
+                </div>
+            </div>
+
+            <p class="menu-label">MAIN MENU</p>
+
+            <nav class="side-nav">
+                <a href="#dashboard" class="nav-link active"> 
+                    <span>▦</span> Dashboard
+                </a>
+                <a href="#students" class="nav-link">
+                    <span>♙</span> Students
+                </a>
+                <a href="#add-student" class="nav-link">
+                    <span>＋</span> Add Student
+                </a>
+                <a href="#mercy" class="nav-link">
+                    <span>✧</span> Mercy Committee
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-note">
+                    <span>✦</span>
+                    <p>Empowering students through better results.</p>
+                </div>
+                <small>StudentHub © 2026</small>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Top Header -->
+            <header class="top-header">
+                <div>
+                    <p class="welcome-text">WELCOME BACK</p>
+                    <h1>Student Dashboard</h1>
+                    <p class="header-subtitle">Manage students and track academic performance.</p>
+                </div>
+
+                <div class="profile">
+                    <div class="profile-icon">A</div>
+                    <div>
+                        <strong>Administrator</strong>
+                        <small>System Manager</small>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Statistics -->
+            <section id="dashboard">
+                <div class="section-heading">
+                    <div>
+                        <h2>Overview</h2>
+                        <p>Academic performance at a glance</p>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card purple-card">
+                        <div class="stat-icon">♙</div>
+                        <p>Total Students</p>
+                        <h3 id="totalStudents">0</h3>
+                        <span>Registered students</span>
+                    </div>
+
+                    <div class="stat-card green-card">
+                        <div class="stat-icon">✓</div>
+                        <p>Passed Students</p>
+                        <h3 id="passedStudents">0</h3>
+                        <span>Average 50 or above</span>
+                    </div>
+
+                    <div class="stat-card orange-card">
+                        <div class="stat-icon">✧</div>
+                        <p>Mercy Committee</p>
+                        <h3 id="mercyStudents">0</h3>
+                        <span>Average from 40 to 49</span>
+                    </div>
+
+                    <div class="stat-card blue-card">
+                        <div class="stat-icon">↗</div>
+                        <p>Overall Average</p>
+                        <h3 id="overallAverage">0%</h3>
+                        <span>All students</span>
+                    </div>
+
+                </div>
+            </section>
+            <!-- Performance Charts -->
+<section id="charts-section" class="content-card">
+    <div class="section-heading">
+        <div>
+            <h2>Academic Analytics</h2>
+            <p>Visual overview of student performance</p>
+        </div>
+    </div>
+
+    <div class="charts-grid">
+        <div class="chart-card">
+            <h3>Pass vs Fail</h3>
+            <canvas id="resultChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h3>Students by Course</h3>
+            <canvas id="courseChart"></canvas>
+        </div>
+    </div>
+</section>
+
+            <!-- Add Student -->
+            <section id="add-student" class="content-card">
+                <div class="section-heading">
+                    <div>
+                        <h2>Add New Student</h2>
+                        <p>Enter student information and academic grades</p>
+                    </div>
+                    <div class="heading-icon">＋</div>
+                </div>
+
+                <div class="form-grid">
+                    <div class="input-group-custom full-width">
+    <label for="studentName">Student Name</label>
+    <input type="text" id="studentName" class="form-control"
+        placeholder="Enter full student name">
+</div>
+
+<div class="input-group-custom full-width">
+    <label for="studentCourse">Course</label>
+    <select id="studentCourse" class="form-select">
+        <option value="">Select Course</option>
+        <option value="Web Development">Web Development</option>
+        <option value="JavaScript">JavaScript</option>
+        <option value="Python">Python</option>
+        <option value="UI/UX Design">UI/UX Design</option>
+        <option value="Database">Database</option>
+        <option value="Computer Science">Computer Science</option>
+    </select>
+</div>
+
+                    <div class="input-group-custom">
+                        <label for="grade1">Subject 1 Grade</label>
+                        <input type="number" id="grade1" class="form-control"
+                            placeholder="0 - 100" min="0" max="100">
+                    </div>
+
+                    <div class="input-group-custom">
+                        <label for="grade2">Subject 2 Grade</label>
+                        <input type="number" id="grade2" class="form-control"
+                            placeholder="0 - 100" min="0" max="100">
+                    </div>
+
+                    <div class="input-group-custom">
+                        <label for="grade3">Subject 3 Grade</label>
+                        <input type="number" id="grade3" class="form-control"
+                            placeholder="0 - 100" min="0" max="100">
+                    </div>
+
+                    <div class="input-group-custom">
+                        <label for="attendance">Attendance Percentage</label>
+                        <input type="number" id="attendance" class="form-control"
+                            placeholder="0 - 100" min="0" max="100">
+                    </div>
+                </div>
+
+                <div id="errorMessage" class="text-danger mt-3"></div>
+
+                <button id="addStudentBtn" class="primary-button">
+                    <span>＋</span> Add Student
+<button id="cancelEditBtn" class="cancel-edit-button">
+    Cancel Edit
+</button>
+            </section>
+
+            <!-- Students List -->
+            </section>
+
+            <!-- Students List -->
+            <section id="students" class="content-card">
+                <div class="section-heading">
+                    <div>
+                        <h2>Students Directory</h2>
+                        <p>Successfully added students</p>
+                    </div>
+                    <span class="directory-label">STUDENT RECORDS</span>
+                </div>
+<input
+    type="text"
+    id="searchStudent"
+    class="form-control mb-3"
+    placeholder="Search for a student..."
+>
+<div class="input-group-custom mb-3">
+    <label for="resultFilter">Filter by Result</label>
+    <select id="resultFilter" class="form-select">
+        <option value="all">All Students</option>
+        <option value="Pass">Pass</option>
+        <option value="Fail">Fail</option>
+    </select>
+</div>
+<div class="input-group-custom mb-3">
+    <label for="courseFilter">Filter by Course</label>
+    <select id="courseFilter" class="form-select">
+        <option value="all">All Courses</option>
+        <option value="Web Development">Web Development</option>
+        <option value="JavaScript">JavaScript</option>
+        <option value="Python">Python</option>
+        <option value="UI/UX Design">UI/UX Design</option>
+        <option value="Database">Database</option>
+        <option value="Computer Science">Computer Science</option>
+    </select>
+</div>
+                <div id="studentsListDisplay">
+                    <p class="empty-state">No students added yet.</p>
+                </div>
+            </section>
+
+            <!-- Mercy Committee -->
+            <section id="mercy" class="content-card mercy-card">
+                <div class="section-heading">
+                    <div>
+                        <h2>Mercy Committee Report</h2>
+                        <p>Review students who qualify for additional marks</p>
+                    </div>
+                    <div class="heading-icon">✧</div>
+                </div>
+
+                <button id="mercyBtn" class="mercy-button">
+    Activate Mercy Committee
+</button>
+
+<div id="mercyReport" class="report-area">
+    <p class="empty-state">The final report will appear here.</p>
+</div>
+
+<button id="printReportBtn" class="primary-button mt-3">
+    Print Report
+</button>
+            </section>
+
+            <footer class="page-footer">
+                <p>StudentHub — Student Results Management System</p>
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
