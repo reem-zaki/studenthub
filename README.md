@@ -1,4 +1,4 @@
-![StudentHub Cover](./studenthub-cover.png)
+![StudentHub Cover](./studenthub-cover.jpg)
 StudentHub – Student Results Management System
 
 A responsive web application designed to manage student records, track academic performance, and generate student results reports.
