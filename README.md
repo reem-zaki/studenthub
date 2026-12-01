@@ -1,3 +1,8 @@
+<div align="center">
+
+![StudentHub Cover](./studenthub-cover.png)
+
+</div>
 StudentHub – Student Results Management System
 
 A responsive web application designed to manage student records, track academic performance, and generate student results reports.
@@ -59,3 +64,4 @@ Developed as a Computer Science student portfolio project.
 ## Mercy Committee Report
 
 ![Mercy Committee Report](./mercy-committee-report.png)
+
